@@ -1,0 +1,27 @@
+Custom ELF Loader intended for pedagogic use
+
+
+Generating test_files :
+    cd PATH_TO/tests_case/
+    FOR OPT h S s r x :
+        for i in *.o;do  
+            e=$(echo $i | sed 's/.o//g')
+            arm-linux-gnueabi-readelf -h $i > h_$e
+            arm-linux-gnueabi-readelf -S $i > S_$e
+            arm-linux-gnueabi-readelf -s $i > s_$e
+            arm-linux-gnueabi-readelf -r $i > r_$e
+            file="xALL_$e"
+            j=0
+            res=0
+            while [ $res -eq 0 ];do
+                arm-linux-gnueabi-readelf -x $j $i > tmp
+                res=$?
+                cat tmp >> $file
+                ((j++))
+            ;done
+        ;done
+        rm tmp
+
+
+Compile for big endian and without stdlib 
+arm-linux-gnueabi-ld -EB -nostdlib -r -o res.o exemple1.o exemple2.o

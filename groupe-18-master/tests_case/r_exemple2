@@ -1,0 +1,5 @@
+
+Relocation section '.rel.text' at offset 0xf8 contains 2 entries:
+ Offset     Info    Type            Sym.Value  Sym. Name
+00000000  0000081c R_ARM_CALL        00000000   other
+00000008  0000071d R_ARM_JUMP24      00000000   loop

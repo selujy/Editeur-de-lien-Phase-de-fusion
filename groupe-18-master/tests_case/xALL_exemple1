@@ -1,0 +1,53 @@
+Section '' has no data to dump.
+
+Hex dump of section '.text':
+ NOTE: This section has relocations against it, but these have NOT been applied to this dump.
+  0x00000000 e3a00000 ebfffffe e2500001 1afffffe .........P......
+  0x00000010 ef123456                            ..4V
+
+
+Hex dump of section '.rel.text':
+  0x00000000 00000004 00000a1c 0000000c 0000091d ................
+
+
+Hex dump of section '.data':
+ NOTE: This section has relocations against it, but these have NOT been applied to this dump.
+  0x00000000 00000000                            ....
+
+
+Hex dump of section '.rel.data':
+  0x00000000 00000000 00000a02                   ........
+
+Section '.bss' has no data to dump.
+
+Hex dump of section '.ARM.attributes':
+  0x00000000 41000000 11616561 62690001 00000007 A....aeabi......
+  0x00000010 0801                                ..
+
+
+Hex dump of section '.symtab':
+  0x00000000 00000000 00000000 00000000 00000000 ................
+  0x00000010 00000000 00000000 00000000 03000001 ................
+  0x00000020 00000000 00000000 00000000 03000003 ................
+  0x00000030 00000000 00000000 00000000 03000005 ................
+  0x00000040 00000001 00000000 00000000 00000001 ................
+  0x00000050 00000006 00000000 00000000 00000001 ................
+  0x00000060 00000009 00000010 00000000 00000001 ................
+  0x00000070 00000000 00000000 00000000 03000006 ................
+  0x00000080 0000000d 00000000 00000000 10000000 ................
+  0x00000090 00000012 00000008 00000000 10000001 ................
+  0x000000a0 00000017 00000000 00000000 10000000 ................
+
+
+Hex dump of section '.strtab':
+  0x00000000 00646561 64002461 00656e64 006d6169 .dead.$a.end.mai
+  0x00000010 6e006c6f 6f70006f 74686572 00       n.loop.other.
+
+
+Hex dump of section '.shstrtab':
+  0x00000000 002e7379 6d746162 002e7374 72746162 ..symtab..strtab
+  0x00000010 002e7368 73747274 6162002e 72656c2e ..shstrtab..rel.
+  0x00000020 74657874 002e7265 6c2e6461 7461002e text..rel.data..
+  0x00000030 62737300 2e41524d 2e617474 72696275 bss..ARM.attribu
+  0x00000040 74657300                            tes.
+

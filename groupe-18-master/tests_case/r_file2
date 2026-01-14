@@ -1,0 +1,5 @@
+
+Relocation section '.rel.text' at offset 0x1b0 contains 2 entries:
+ Offset     Info    Type            Sym.Value  Sym. Name
+00000014  00000d1c R_ARM_CALL        00000000   puts
+00000020  00000503 R_ARM_REL32       00000000   .rodata

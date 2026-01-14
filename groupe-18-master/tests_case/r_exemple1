@@ -1,0 +1,9 @@
+
+Relocation section '.rel.text' at offset 0x130 contains 2 entries:
+ Offset     Info    Type            Sym.Value  Sym. Name
+00000004  00000a1c R_ARM_CALL        00000000   other
+0000000c  0000091d R_ARM_JUMP24      00000008   loop
+
+Relocation section '.rel.data' at offset 0x140 contains 1 entry:
+ Offset     Info    Type            Sym.Value  Sym. Name
+00000000  00000a02 R_ARM_ABS32       00000000   other
